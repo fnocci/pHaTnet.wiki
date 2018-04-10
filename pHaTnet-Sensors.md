@@ -8,3 +8,5 @@ Each pHaTnet Sensor consists of the following components:
 * A micro USB male to standard B-type male USB cable for programming the board & recharging the battery
 * [A Featherwing OLED display](https://www.adafruit.com/product/2900)
 * A 3D printed case
+* Arduino code to run the Feather board
+* Firmware to run the nRF5 chip on the Feather board
