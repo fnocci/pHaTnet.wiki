@@ -2,6 +2,8 @@ Our motivation for doing the pHaTnet project was the simple desire to get a full
 
 This is what the yogurt looks like in the store, all cup-set sheep's milk yogurt and packaged in glass:
 
+![](http://mohawkdrumlin.com/wp-content/uploads/2018/01/cropped-YOGURT_JARS.png)
+
 The immediate purpose of the pHaTnet project is to raise an alert when the yogurt is about to reach target pH and only have to trudge down to the creamery in our jammies once.  Since it is uphill in the snow in both directions after all.
 
 The larger purpose of the pHaTnet project is to provide artisanal producers of fermented foods with a way to build and deploy wireless pH & Temperature sensors with each batch of fermented foods -- yogurt, cheese, cured meats, vinegar, lutefisk, naturally fermented vegetables such as sauerkraut -- and have a continuous stream of pH and Temperature data delivered to a database in such a way that it drains the sensor's battery slowly enough that the thing lasts a few weeks (or months, or even years...) and yet the sensor can move around to different aging and storage environments without being tethered to a power supply, while still being rechargeable between batches.  
