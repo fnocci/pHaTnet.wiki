@@ -1,3 +1,6 @@
+# Mohawk Drumlin Lab pHaTnet Project
+
+## Motivation
 Our motivation for doing the pHaTnet project was the simple desire to get a full night's sleep. Occasionally it may be interrupted once when we need to get up and move the yogurt in our on-farm yogurt production plant from the incubation room to the walk-in cooler.  Originally, we'd set our alarm when we think it'll be ready, trudge down to the plant in our jammies (in winter through several feet of snow), put on a uniform and a hair net, calibrate the pH meter, slip into the incubator and test a few marked sample jars.  If we'd estimated it'd be another couple hours, we set our alarms again, and do the whole thing over.  
 
 This is what the yogurt looks like in the store, all cup-set sheep's milk yogurt and packaged in glass:
@@ -5,6 +8,8 @@ This is what the yogurt looks like in the store, all cup-set sheep's milk yogurt
 ![](http://mohawkdrumlin.com/wp-content/uploads/2018/01/cropped-YOGURT_JARS.png)
 
 The immediate purpose of the pHaTnet project is to raise an alert when the yogurt is about to reach target pH and only have to trudge down to the creamery in our jammies once.  Since it is uphill in the snow in both directions after all.
+
+## What does pHaTnet Do?
 
 The larger purpose of the pHaTnet project is to provide artisanal producers of fermented foods with a way to build and deploy wireless pH & Temperature sensors with each batch of fermented foods -- yogurt, cheese, cured meats, vinegar, lutefisk, naturally fermented vegetables such as sauerkraut -- and have a continuous stream of pH and Temperature data delivered to a database in such a way that it drains the sensor's battery slowly enough that the thing lasts a few weeks (or months, or even years...) and yet the sensor can move around to different aging and storage environments without being tethered to a power supply, while still being rechargeable between batches.  
 
@@ -14,7 +19,9 @@ The other two problems with this Halo unit regard its concept of alerts and data
 
 Admittedly, we have learned a lot about the evolution of pH and Temperature in our yogurt in different phases of production by sticking a Halo probe in it and monitoring it intermittently when we're there, but...we need pro-active alerts and continuous logging, even when we're not hanging around the creamery.  That being said, the Halo hardware is seriously awesome. 
 
-Anyway, after evaluating this Hanna unit in great and gory detail, we realized we'd either have to completely reverse engineer the firmware on the Halo's BLE chip (fun!) and the client software on the Android devices (not too hard), or maybe beg their engineers for new features (good luck!) or simply build our own sensors and data infrastructure (more fun!).  It's entirely possible that Hanna will release updated firmware and Android/iPhone/Raspberry Pi code to make this Hanna probe a unit that works well and plays well with a wider variety of use cases. In the mean time, we build our thing, since our good night's sleep depends on it.  
+Anyway, after evaluating this Hanna unit in great and gory detail, we realized we'd either have to completely reverse engineer the firmware on the Halo's BLE chip (fun!) and the client software on the Android devices (two decompiles and it was done),  or simply build our own sensors and data infrastructure (more fun!).  It's entirely possible that Hanna will release updated firmware and Android/iPhone/Raspberry Pi code to make this Hanna probe a unit that works well and plays well with a wider variety of use cases. In the mean time, we build our thing, since our good night's sleep depends on it.  
+
+## Marque 1 pHaTnet design
 
 The following picture gives an overview of how the pHaTnet pH and Temperature sensors currently work in 'production' mode.  Each sensor's probe is stuck into a jar of yogurt (or curing meat, or cheese, or vinegar, or sauerkraut) as it ferments at a perhaps ideal (perhaps not) temperature on the interior of the product.  Ambient temperature can be measured and tracked by other means (e.g. on the Pi Zero W base stations) but the interior product temperature often has a substantial lag when moved say from the incubator to the cooler or affinage facility.  
 
@@ -24,4 +31,6 @@ Right now we just append the pH or Temperature as text to the URL of an Eddyston
 
 In cheese affinage and the curing of meat, your ambient humidity in the cave must be monitored as well.  Likewise, pH and ORP sensors can be used to monitor the strength of Peracetic Acid (PAA) mixes in floor foam, commercial dishwashers used as smallware sanitation devices, air foggers and premixed PAA dispensing hoses for sanitizing floors, walls and large equipment such as pasteurization vats, dairy pipelines and hoses. Furthermore, for FSMA compliance, lab and finished product refrigerators and freezers must be logged as well. Moreover, in pasteurizing dairy plants, specific operator actions and annotations must happen when the vat reaches pasteurization temperature, half an hour later and then when it comes down to culturing temperature.  The time for dairy operator intervention should be alerted rather than guesstimating the time it should happen, then polling.  
 
-These are all separate, but related, projects.  Watch this space.
+## Marque 2 pHaTnet design
+
+![](https://github.com/fnocci/pHaTnet/blob/master/docs/pHaTPi_diagram2.jpg)
