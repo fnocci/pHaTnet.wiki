@@ -37,9 +37,10 @@ Right now we just append the pH or Temperature as text to the URL of an Eddyston
 
 Any data that can be easily changed can also be easily challenged in a regulatory setting.  Hence, we started looking for ways to tamper-proof these data as they're being gathered and sent up for recording through servers higher up on the food chain.  Hence, we need to sign data as it is being produced, and add its tranfer to an immutable record.  
 
-While there are many blockchain 'platforms' and services that say they can help us accomplish this, in an embedded environment like IoT, we are not always guaranteed of having any internet connectivity at all, we're primarily running on low-power ARM devices, and we can't even guarantee that all parts of our disconnected network will always be connected to each other.  Better suited to this agricultural IoT context are permissioned, private blockchains which, rather than propogating the whole chain to every node on the network after an update, distal low-powered nodes only add what signed data they see retrieve to their own provisional Directed Acyclic Graph. As these are sent up to a 'supernode' (in our case the Raspberry Pi 3 Base station), a _Proof-of-Witness_ consensus can be reached as to which blocks belong on the _support blockchain_. 
+While there are many blockchain 'platforms' and services that say they can help us accomplish this, in an embedded environment like IoT, we are not always guaranteed of having any internet connectivity at all, we're primarily running on low-power ARM devices, and we can't even guarantee that all parts of our disconnected network will always be connected to each other.  
 
-[https://ieeexplore.ieee.org/document/8416377](Vegvisir)
+Better suited to this agricultural IoT context are permissioned, private blockchains such as [Vegvisir] (https://ieeexplore.ieee.org/document/8416377) which, rather than propagating the whole chain to every node on the network after an update, distal low-powered nodes only add what signed data they see retrieve to their own provisional Directed Acyclic Graph. As these are sent up to a 'supernode' (in our case the Raspberry Pi 3 Base station), a _Proof-of-Witness_ consensus can be reached as to which blocks belong on the _support blockchain_. 
+
  
 ![](https://github.com/fnocci/pHaTnet/blob/master/docs/pHaTPi_diagram2.jpg)
 
